@@ -1190,6 +1190,8 @@ if (!singleInstance) {
                 'local-network',
                 'local-network-access',
                 'loopback-network',
+                'media',
+                'speaker-selection',
             ]);
             session.defaultSession.setPermissionCheckHandler((_wc, permission) =>
                 ALLOWED_PERMISSIONS.has(permission),
